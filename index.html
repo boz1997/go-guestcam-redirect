@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>GuestCam</title>
+  <script>
+    // Forward every legacy go.guestcam.store request to the apex, keeping the
+    // full path + query (so QR links like /e.html?code=XXXXXX still work).
+    (function () {
+      location.replace('https://guestcam.store' + location.pathname + location.search + location.hash);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://guestcam.store/" />
+</head>
+<body>
+  Redirecting to <a id="l" href="https://guestcam.store/">guestcam.store</a>…
+  <script>document.getElementById('l').href = 'https://guestcam.store' + location.pathname + location.search + location.hash;</script>
+</body>
+</html>
